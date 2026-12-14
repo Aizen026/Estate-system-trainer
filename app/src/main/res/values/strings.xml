@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Estate System</string>
+
+    <!-- Navigation -->
+    <string name="nav_quests">Quests</string>
+    <string name="nav_status">Status</string>
+    <string name="nav_estate">Estate</string>
+    <string name="nav_alerts">Alerts</string>
+    <string name="nav_memes">Memes</string>
+
+    <!-- System Headers -->
+    <string name="system_tag">[ SYSTEM ]</string>
+    <string name="status_window_header">[ HOST STATUS WINDOW ]</string>
+    <string name="quest_board_header">[ ACTIVE QUEST BOARD ]</string>
+    <string name="estate_builder_header">[ FIEFDOM ARCHITECT ]</string>
+    <string name="alerts_header">[ HARASSMENT PROTOCOL ]</string>
+    <string name="meme_vault_header">[ REACTION MEME VAULT ]</string>
+    <string name="widget_description">Holographic Manhwa System widget displaying your Tier, active quests, streak, and live roasts.</string>
+
+    <!-- Actions -->
+    <string name="action_new_quest">Forge Quest</string>
+    <string name="action_poke_system">Poke</string>
+    <string name="action_clear_quest">Clear</string>
+    <string name="action_snooze_quest">Later</string>
+    <string name="action_abandon_quest">Abandon</string>
+    <string name="action_test_roast">Roast Me</string>
+    <string name="action_fire_next_tier">Fire Next Unhinged Alert</string>
+    <string name="action_reset_tier">Reset Tier</string>
+    <string name="action_add_meme">Add Meme</string>
+    <string name="action_pick_image">Pick Meme Image</string>
+    <string name="action_enable_notifications">Grant Alert Permission</string>
+    <string name="action_save">Confirm</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_dismiss">Accept Fate</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_system_reaction">System reaction illustration</string>
+    <string name="cd_host_avatar">Host architect portrait</string>
+    <string name="cd_add_quest">Add new quest</string>
+    <string name="cd_edit_name">Edit host name</string>
+    <string name="cd_delete_meme">Delete custom meme</string>
+    <string name="cd_clear_logs">Clear roast logs</string>
+    <string name="cd_quest_rank">Quest difficulty rank</string>
+    <string name="cd_escalation_tier">Escalation intensity tier</string>
+</resources>

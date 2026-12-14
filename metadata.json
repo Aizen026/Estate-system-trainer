@@ -1,0 +1,6 @@
+{
+  "name": "Estate System",
+  "description": "A manhwa-style System to-do list with RPG status screens, sarcastic roasts, memes, and escalating notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
